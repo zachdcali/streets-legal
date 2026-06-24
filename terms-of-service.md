@@ -26,7 +26,7 @@ We may require age verification at any time and may terminate accounts that we r
 - You must provide accurate information when creating your account and keep it current.
 - You are responsible for all activity that happens under your account.
 - You are responsible for safeguarding your password and any third-party login credentials (e.g. Apple ID) you use to sign in.
-- Notify us promptly at zachdodson34@gmail.com if you believe your account has been compromised.
+- Notify us promptly at support@streetsapp.app if you believe your account has been compromised.
 - You may have only one active account at a time, unless we expressly permit otherwise.
 
 ## 4. Acceptable Use
@@ -115,8 +115,8 @@ We respect intellectual property rights and respond to clear, complete notices o
 DMCA notices must be sent to our designated agent:
 
 - **DMCA Agent**: Zach Dodson
-- **Email**: zachdodson34@gmail.com
-- **Mailing address**: Available upon written request to zachdodson34@gmail.com
+- **Email**: dmca@streetsapp.app
+- **Mailing address**: Available upon written request to dmca@streetsapp.app
 
 ### 9.2 Notice requirements (17 U.S.C. § 512(c)(3))
 
@@ -131,7 +131,7 @@ A valid DMCA notice must include:
 
 ### 9.3 Counter-notice
 
-If you believe content you posted was removed by mistake or misidentification, you may send a counter-notice to zachdodson34@gmail.com containing:
+If you believe content you posted was removed by mistake or misidentification, you may send a counter-notice to dmca@streetsapp.app containing:
 
 1. Your physical or electronic signature.
 2. Identification of the material removed and its location before removal.
@@ -208,7 +208,7 @@ These Terms are governed by the laws of the State of California, United States, 
 
 ### 16.1 Informal resolution first
 
-Before filing any formal action, you agree to first contact us at zachdodson34@gmail.com with a written description of the dispute and to try in good faith to resolve it informally for at least **60 days**.
+Before filing any formal action, you agree to first contact us at support@streetsapp.app with a written description of the dispute and to try in good faith to resolve it informally for at least **60 days**.
 
 ### 16.2 Small claims or binding individual arbitration
 
@@ -226,7 +226,7 @@ Either party may bring an individual action in court for injunctive or other equ
 
 ### 16.5 Opt-out
 
-You may opt out of this arbitration agreement by emailing zachdodson34@gmail.com within 30 days of first accepting these Terms, with the subject line "Arbitration Opt-Out" and your account email in the body.
+You may opt out of this arbitration agreement by emailing support@streetsapp.app within 30 days of first accepting these Terms, with the subject line "Arbitration Opt-Out" and your account email in the body.
 
 ## 17. Changes to These Terms
 
@@ -248,6 +248,6 @@ Continued use of the Service after a change becomes effective constitutes accept
 
 Questions about these Terms? Reach us at:
 
-- **General**: zachdodson34@gmail.com
-- **DMCA**: zachdodson34@gmail.com
+- **General**: support@streetsapp.app
+- **DMCA**: dmca@streetsapp.app
 - **Operator**: Zach Dodson

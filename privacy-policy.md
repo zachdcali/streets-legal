@@ -83,7 +83,7 @@ You can:
 
 - **Access and correct** your account information from within the app.
 - **Delete your account** at any time using the in-app "Delete Account" feature (Settings → Profile). See Section 5 for what happens on deletion.
-- **Export your data** by emailing zachdodson34@gmail.com (we will respond within 30 days).
+- **Export your data** by emailing support@streetsapp.app (we will respond within 30 days).
 - **Withdraw consent** for optional features (e.g. revoke location permission via your device settings).
 
 ### 6.1 EU / EEA / UK users (GDPR)
@@ -111,11 +111,11 @@ Depending on your relationship with Streets and applicable law, you may have pri
 - Opt out of the sale or sharing of personal information — **we do not sell your personal information or share it for cross-context behavioral advertising**.
 - Non-discrimination for exercising your rights.
 
-To exercise any of these rights, contact zachdodson34@gmail.com.
+To exercise any of these rights, contact privacy@streetsapp.app.
 
 ## 7. Children
 
-Streets is intended for users aged **13 and older**. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided us personal information, contact zachdodson34@gmail.com and we will delete it.
+Streets is intended for users aged **13 and older**. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided us personal information, contact privacy@streetsapp.app and we will delete it.
 
 Users under 18 should use Streets only with the involvement and consent of a parent or legal guardian.
 
@@ -146,6 +146,6 @@ Continued use of the Service after a change becomes effective constitutes accept
 
 If you have questions or want to exercise any of your rights:
 
-- **Privacy questions**: zachdodson34@gmail.com
-- **General contact**: zachdodson34@gmail.com
+- **Privacy questions**: privacy@streetsapp.app
+- **General contact**: support@streetsapp.app
 - **Operator**: Zach Dodson
