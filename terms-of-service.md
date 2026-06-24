@@ -2,27 +2,12 @@
 
 > **Disclaimer**: This is a template. Streets is a solo-developed project. These terms have been drafted to maximize liability protection but have not been reviewed by an attorney. For production-grade legal protection, have a licensed attorney review and customize these documents to your jurisdiction.
 
-## Placeholders to fill in before publishing
-
-- [ ] `{{OPERATOR_LEGAL_NAME}}` — your legal name or the legal entity operating Streets
-- [ ] `{{OPERATOR_EMAIL}}` — general contact email (e.g. hello@streets-app.com)
-- [ ] `{{DMCA_EMAIL}}` — designated DMCA agent email (e.g. dmca@streets-app.com)
-- [ ] `{{DMCA_AGENT_NAME}}` — name of the person designated as DMCA agent
-- [ ] `{{DMCA_AGENT_ADDRESS}}` — physical mailing address for DMCA notices
-- [ ] `{{GOVERNING_STATE}}` — US state whose law governs these Terms (e.g. California)
-- [ ] `{{ARBITRATION_VENUE}}` — county/state where arbitration takes place
-- [ ] `{{EFFECTIVE_DATE}}` — date these Terms first become effective
-- [ ] `{{LAST_UPDATED}}` — most recent revision date
-- [ ] Register the DMCA agent designation with the US Copyright Office (https://www.copyright.gov/dmca-directory/)
-
----
-
-**Effective date**: {{EFFECTIVE_DATE}}
-**Last updated**: {{LAST_UPDATED}}
+**Effective date**: 2026-06-24
+**Last updated**: 2026-06-24
 
 ## 1. Acceptance of These Terms
 
-These Terms of Service ("Terms") are a binding agreement between you and {{OPERATOR_LEGAL_NAME}} ("Streets," "we," "us," or "our") and govern your use of the Streets mobile app and related services (the "Service").
+These Terms of Service ("Terms") are a binding agreement between you and Zach Dodson ("Streets," "we," "us," or "our") and govern your use of the Streets mobile app and related services (the "Service").
 
 **By creating an account or using the Service, you agree to these Terms and to our Privacy Policy.** If you do not agree, do not use the Service.
 
@@ -43,7 +28,7 @@ We may require age verification at any time and may terminate accounts that we r
 - You must provide accurate information when creating your account and keep it current.
 - You are responsible for all activity that happens under your account.
 - You are responsible for safeguarding your password and any third-party login credentials (e.g. Apple ID) you use to sign in.
-- Notify us promptly at {{OPERATOR_EMAIL}} if you believe your account has been compromised.
+- Notify us promptly at zachdodson34@gmail.com if you believe your account has been compromised.
 - You may have only one active account at a time, unless we expressly permit otherwise.
 
 ## 4. Acceptable Use
@@ -71,7 +56,7 @@ You retain ownership of the content you submit to Streets — including photos, 
 
 ### 5.2 License to us
 
-By submitting Your Content, you grant {{OPERATOR_LEGAL_NAME}} a worldwide, non-exclusive, royalty-free, sublicensable, transferable license to host, store, reproduce, modify (for purposes like cropping, resizing, thumbnailing, and format conversion), publicly display, publicly perform, and distribute Your Content in connection with operating, promoting, and improving the Service.
+By submitting Your Content, you grant Zach Dodson a worldwide, non-exclusive, royalty-free, sublicensable, transferable license to host, store, reproduce, modify (for purposes like cropping, resizing, thumbnailing, and format conversion), publicly display, publicly perform, and distribute Your Content in connection with operating, promoting, and improving the Service.
 
 This license continues for as long as Your Content is on the Service. If you delete Your Content or your account, the license ends for new uses, but: (a) reasonable copies may remain in encrypted backups for up to 30 days, and (b) anonymized derivatives that have been incorporated into the public dataset (e.g. anonymized reviews) may remain to preserve other users' experience, as described in our Privacy Policy.
 
@@ -131,9 +116,9 @@ We respect intellectual property rights and respond to clear, complete notices o
 
 DMCA notices must be sent to our designated agent:
 
-- **DMCA Agent**: {{DMCA_AGENT_NAME}}
-- **Email**: {{DMCA_EMAIL}}
-- **Mailing address**: {{DMCA_AGENT_ADDRESS}}
+- **DMCA Agent**: Zach Dodson
+- **Email**: zachdodson34@gmail.com
+- **Mailing address**: Available upon written request to zachdodson34@gmail.com
 
 ### 9.2 Notice requirements (17 U.S.C. § 512(c)(3))
 
@@ -148,7 +133,7 @@ A valid DMCA notice must include:
 
 ### 9.3 Counter-notice
 
-If you believe content you posted was removed by mistake or misidentification, you may send a counter-notice to {{DMCA_EMAIL}} containing:
+If you believe content you posted was removed by mistake or misidentification, you may send a counter-notice to zachdodson34@gmail.com containing:
 
 1. Your physical or electronic signature.
 2. Identification of the material removed and its location before removal.
@@ -171,7 +156,7 @@ Sections that by their nature should survive termination — including Sections 
 
 THE SERVICE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITH ALL FAULTS, AND WITHOUT WARRANTY OF ANY KIND.
 
-To the maximum extent permitted by applicable law, {{OPERATOR_LEGAL_NAME}} disclaims all warranties, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, title, non-infringement, accuracy, and any warranty arising from course of dealing or usage of trade.
+To the maximum extent permitted by applicable law, Zach Dodson disclaims all warranties, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, title, non-infringement, accuracy, and any warranty arising from course of dealing or usage of trade.
 
 Without limiting the foregoing, we make no warranty that:
 
@@ -187,7 +172,7 @@ Some jurisdictions do not allow the exclusion of certain warranties; in those ju
 
 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW:
 
-- **No indirect damages.** {{OPERATOR_LEGAL_NAME}} will not be liable for any indirect, incidental, special, consequential, exemplary, or punitive damages — including loss of profits, revenue, data, goodwill, or other intangibles — arising out of or in connection with the Service, even if we have been advised of the possibility of such damages.
+- **No indirect damages.** Zach Dodson will not be liable for any indirect, incidental, special, consequential, exemplary, or punitive damages — including loss of profits, revenue, data, goodwill, or other intangibles — arising out of or in connection with the Service, even if we have been advised of the possibility of such damages.
 - **Cap on liability.** Our total aggregate liability for any and all claims arising out of or relating to the Service or these Terms will not exceed the greater of (a) the total amount you paid us in the twelve (12) months immediately before the event giving rise to the claim, or (b) **fifty US dollars (US $50.00)**.
 
 The limitations in this section apply regardless of the legal theory (contract, tort, strict liability, or otherwise) and even if a limited remedy fails of its essential purpose.
@@ -196,7 +181,7 @@ Some jurisdictions do not allow the limitation or exclusion of liability for inc
 
 ## 13. Indemnification
 
-You agree to defend, indemnify, and hold harmless {{OPERATOR_LEGAL_NAME}} and its officers, employees, contractors, and agents from and against any and all claims, liabilities, damages, losses, costs, and expenses (including reasonable attorneys' fees) arising out of or related to:
+You agree to defend, indemnify, and hold harmless Zach Dodson and its officers, employees, contractors, and agents from and against any and all claims, liabilities, damages, losses, costs, and expenses (including reasonable attorneys' fees) arising out of or related to:
 
 - Your Content;
 - Your use of the Service;
@@ -217,7 +202,7 @@ We make no warranty about the accuracy of AI-extracted content. The disclaimers 
 
 ## 15. Governing Law
 
-These Terms are governed by the laws of the State of {{GOVERNING_STATE}}, United States, without regard to its conflict-of-laws rules. The United Nations Convention on Contracts for the International Sale of Goods does not apply.
+These Terms are governed by the laws of the State of California, United States, without regard to its conflict-of-laws rules. The United Nations Convention on Contracts for the International Sale of Goods does not apply.
 
 ## 16. Dispute Resolution; Arbitration; Class-Action Waiver
 
@@ -225,13 +210,13 @@ These Terms are governed by the laws of the State of {{GOVERNING_STATE}}, United
 
 ### 16.1 Informal resolution first
 
-Before filing any formal action, you agree to first contact us at {{OPERATOR_EMAIL}} with a written description of the dispute and to try in good faith to resolve it informally for at least **60 days**.
+Before filing any formal action, you agree to first contact us at zachdodson34@gmail.com with a written description of the dispute and to try in good faith to resolve it informally for at least **60 days**.
 
 ### 16.2 Small claims or binding individual arbitration
 
-If informal resolution fails, any dispute arising out of or relating to these Terms or the Service will be resolved by either (a) **small-claims court** in {{ARBITRATION_VENUE}} if the claim qualifies, or (b) **binding individual arbitration** administered by the American Arbitration Association (AAA) under its Consumer Arbitration Rules.
+If informal resolution fails, any dispute arising out of or relating to these Terms or the Service will be resolved by either (a) **small-claims court** in Los Angeles County, California if the claim qualifies, or (b) **binding individual arbitration** administered by the American Arbitration Association (AAA) under its Consumer Arbitration Rules.
 
-The arbitration will take place in {{ARBITRATION_VENUE}} (or by remote hearing). The arbitrator's award is final and binding and may be entered as a judgment in any court of competent jurisdiction.
+The arbitration will take place in Los Angeles County, California (or by remote hearing). The arbitrator's award is final and binding and may be entered as a judgment in any court of competent jurisdiction.
 
 ### 16.3 Class-action waiver
 
@@ -243,7 +228,7 @@ Either party may bring an individual action in court for injunctive or other equ
 
 ### 16.5 Opt-out
 
-You may opt out of this arbitration agreement by emailing {{OPERATOR_EMAIL}} within 30 days of first accepting these Terms, with the subject line "Arbitration Opt-Out" and your account email in the body.
+You may opt out of this arbitration agreement by emailing zachdodson34@gmail.com within 30 days of first accepting these Terms, with the subject line "Arbitration Opt-Out" and your account email in the body.
 
 ## 17. Changes to These Terms
 
@@ -265,6 +250,6 @@ Continued use of the Service after a change becomes effective constitutes accept
 
 Questions about these Terms? Reach us at:
 
-- **General**: {{OPERATOR_EMAIL}}
-- **DMCA**: {{DMCA_EMAIL}}
-- **Operator**: {{OPERATOR_LEGAL_NAME}}
+- **General**: zachdodson34@gmail.com
+- **DMCA**: zachdodson34@gmail.com
+- **Operator**: Zach Dodson

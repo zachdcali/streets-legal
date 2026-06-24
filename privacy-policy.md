@@ -2,24 +2,12 @@
 
 > **Disclaimer**: This is a template. Streets is a solo-developed project. These terms have been drafted to maximize liability protection but have not been reviewed by an attorney. For production-grade legal protection, have a licensed attorney review and customize these documents to your jurisdiction.
 
-## Placeholders to fill in before publishing
-
-- [ ] `{{OPERATOR_LEGAL_NAME}}` — your legal name or the legal entity operating Streets
-- [ ] `{{OPERATOR_EMAIL}}` — general contact email (e.g. hello@streets-app.com)
-- [ ] `{{PRIVACY_EMAIL}}` — privacy-specific contact (e.g. privacy@streets-app.com)
-- [ ] `{{EFFECTIVE_DATE}}` — date this policy first becomes effective (e.g. 2026-07-01)
-- [ ] `{{LAST_UPDATED}}` — most recent revision date
-- [ ] Confirm hosting region(s) — currently stated as United States via Supabase
-- [ ] Confirm third-party processors listed in Section 4 still match production integrations
-
----
-
-**Effective date**: {{EFFECTIVE_DATE}}
-**Last updated**: {{LAST_UPDATED}}
+**Effective date**: 2026-06-24
+**Last updated**: 2026-06-24
 
 ## 1. Introduction
 
-Welcome to Streets ("Streets," "we," "us," or "our"), operated by {{OPERATOR_LEGAL_NAME}}. Streets is a mobile application that helps skateboarders discover, share, and review skate spots.
+Welcome to Streets ("Streets," "we," "us," or "our"), operated by Zach Dodson. Streets is a mobile application that helps skateboarders discover, share, and review skate spots.
 
 This Privacy Policy explains what information we collect, how we use it, who we share it with, and the choices you have. It applies to all use of the Streets mobile app and related services (together, the "Service").
 
@@ -70,13 +58,13 @@ We do not use your data for automated decision-making with legal or similarly si
 
 We share data only with the service providers listed below, and only to the extent needed for them to do their job. We do **not** sell your data and we do **not** participate in ad-tech tracking.
 
-| Provider | Purpose | Data shared | Region |
-|---|---|---|---|
-| **Supabase** | Database hosting, authentication, file/photo storage | All account and content data | United States |
-| **Apple** | "Sign in with Apple" authentication | Apple-provided subject ID, optionally email | Per Apple's policy |
-| **Google** | "Sign in with Google" authentication (if enabled) | Google-provided subject ID, optionally email | Per Google's policy |
-| **Photon (Komoot)** | Address / place-name autocomplete when you submit a spot | The text you type into the search field | European Union |
-| **OSRM (Open Source Routing Machine)** | Routing / directions between spots | Origin and destination coordinates only | Public service |
+| Provider                               | Purpose                                                  | Data shared                                  | Region              |
+| -------------------------------------- | -------------------------------------------------------- | -------------------------------------------- | ------------------- |
+| **Supabase**                           | Database hosting, authentication, file/photo storage     | All account and content data                 | United States       |
+| **Apple**                              | "Sign in with Apple" authentication                      | Apple-provided subject ID, optionally email  | Per Apple's policy  |
+| **Google**                             | "Sign in with Google" authentication (if enabled)        | Google-provided subject ID, optionally email | Per Google's policy |
+| **Photon (Komoot)**                    | Address / place-name autocomplete when you submit a spot | The text you type into the search field      | European Union      |
+| **OSRM (Open Source Routing Machine)** | Routing / directions between spots                       | Origin and destination coordinates only      | Public service      |
 
 We may also disclose information if required by law (subpoena, court order, lawful government request), to enforce our Terms, to protect the safety of users or the public, or in connection with a sale or transfer of the Service (in which case the acquirer will be bound by this policy).
 
@@ -97,7 +85,7 @@ You can:
 
 - **Access and correct** your account information from within the app.
 - **Delete your account** at any time using the in-app "Delete Account" feature (Settings → Profile). See Section 5 for what happens on deletion.
-- **Export your data** by emailing {{PRIVACY_EMAIL}} (we will respond within 30 days).
+- **Export your data** by emailing zachdodson34@gmail.com (we will respond within 30 days).
 - **Withdraw consent** for optional features (e.g. revoke location permission via your device settings).
 
 ### 6.1 EU / EEA / UK users (GDPR)
@@ -125,11 +113,11 @@ If you are a California resident, you have the right to:
 - Opt out of the "sale" or "sharing" of personal information — **we do not sell or share your personal information** as those terms are defined under the CCPA.
 - Non-discrimination for exercising your rights.
 
-To exercise any of these rights, contact {{PRIVACY_EMAIL}}.
+To exercise any of these rights, contact zachdodson34@gmail.com.
 
 ## 7. Children
 
-Streets is intended for users aged **13 and older**. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided us personal information, contact {{PRIVACY_EMAIL}} and we will delete it.
+Streets is intended for users aged **13 and older**. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided us personal information, contact zachdodson34@gmail.com and we will delete it.
 
 Users under 18 should use Streets only with the involvement and consent of a parent or legal guardian.
 
@@ -160,6 +148,6 @@ Continued use of the Service after a change becomes effective constitutes accept
 
 If you have questions or want to exercise any of your rights:
 
-- **Privacy questions**: {{PRIVACY_EMAIL}}
-- **General contact**: {{OPERATOR_EMAIL}}
-- **Operator**: {{OPERATOR_LEGAL_NAME}}
+- **Privacy questions**: zachdodson34@gmail.com
+- **General contact**: zachdodson34@gmail.com
+- **Operator**: Zach Dodson
