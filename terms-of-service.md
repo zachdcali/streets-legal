@@ -249,5 +249,6 @@ Continued use of the Service after a change becomes effective constitutes accept
 Questions about these Terms? Reach us at:
 
 - **General**: support@streetsapp.app
+- **Privacy**: privacy@streetsapp.app
 - **DMCA**: dmca@streetsapp.app
 - **Operator**: Zach Dodson
