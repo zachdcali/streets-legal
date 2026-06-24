@@ -1,7 +1,5 @@
 # Streets Terms of Service
 
-> **Disclaimer**: This is a template. Streets is a solo-developed project. These terms have been drafted to maximize liability protection but have not been reviewed by an attorney. For production-grade legal protection, have a licensed attorney review and customize these documents to your jurisdiction.
-
 **Effective date**: 2026-06-24
 **Last updated**: 2026-06-24
 
@@ -58,7 +56,7 @@ You retain ownership of the content you submit to Streets — including photos, 
 
 By submitting Your Content, you grant Zach Dodson a worldwide, non-exclusive, royalty-free, sublicensable, transferable license to host, store, reproduce, modify (for purposes like cropping, resizing, thumbnailing, and format conversion), publicly display, publicly perform, and distribute Your Content in connection with operating, promoting, and improving the Service.
 
-This license continues for as long as Your Content is on the Service. If you delete Your Content or your account, the license ends for new uses, but: (a) reasonable copies may remain in encrypted backups for up to 30 days, and (b) anonymized derivatives that have been incorporated into the public dataset (e.g. anonymized reviews) may remain to preserve other users' experience, as described in our Privacy Policy.
+This license continues for as long as Your Content is on the Service. If you delete Your Content or your account, the license ends for new uses, but: (a) reasonable copies may remain in encrypted backups for up to 30 days, (b) public spot submissions, photos, reports, and comments may remain visible in detached or anonymized form to preserve the shared spot database and discussion threads, and (c) aggregated or anonymized information may remain as described in our Privacy Policy.
 
 ### 5.3 Your warranties
 

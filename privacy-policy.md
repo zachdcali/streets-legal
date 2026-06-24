@@ -1,7 +1,5 @@
 # Streets Privacy Policy
 
-> **Disclaimer**: This is a template. Streets is a solo-developed project. These terms have been drafted to maximize liability protection but have not been reviewed by an attorney. For production-grade legal protection, have a licensed attorney review and customize these documents to your jurisdiction.
-
 **Effective date**: 2026-06-24
 **Last updated**: 2026-06-24
 
@@ -19,12 +17,12 @@ We collect only what we need to operate Streets. Each category below explains wh
 
 ### 2.1 Account information
 
-- **What**: email address, display name, avatar image, authentication identifiers (e.g. Apple or Google sign-in subject ID).
+- **What**: email address, display name, avatar image, and authentication identifiers (including Apple sign-in identifiers if you use Sign in with Apple).
 - **Why**: to create and secure your account, identify your contributions to other users, and let you sign back in.
 
 ### 2.2 Content you create
 
-- **What**: skate spots you submit (name, description, type, location coordinates), photos you upload, reviews, comments, favorites, "mark unskatable" reports, and any other content you post.
+- **What**: skate spots you submit (name, description, type, location coordinates), photos you upload, reviews, comments, favorites, "mark unskatable" reports, report photos, report notes, and photo metadata you choose to provide with a report (such as EXIF date or GPS metadata when available).
 - **Why**: to provide the core function of the app — sharing spots with other skaters.
 
 ### 2.3 Device and location data
@@ -58,13 +56,13 @@ We do not use your data for automated decision-making with legal or similarly si
 
 We share data only with the service providers listed below, and only to the extent needed for them to do their job. We do **not** sell your data and we do **not** participate in ad-tech tracking.
 
-| Provider                               | Purpose                                                  | Data shared                                  | Region              |
-| -------------------------------------- | -------------------------------------------------------- | -------------------------------------------- | ------------------- |
-| **Supabase**                           | Database hosting, authentication, file/photo storage     | All account and content data                 | United States       |
-| **Apple**                              | "Sign in with Apple" authentication                      | Apple-provided subject ID, optionally email  | Per Apple's policy  |
-| **Google**                             | "Sign in with Google" authentication (if enabled)        | Google-provided subject ID, optionally email | Per Google's policy |
-| **Photon (Komoot)**                    | Address / place-name autocomplete when you submit a spot | The text you type into the search field      | European Union      |
-| **OSRM (Open Source Routing Machine)** | Routing / directions between spots                       | Origin and destination coordinates only      | Public service      |
+| Provider                               | Purpose                                                  | Data shared                                 | Region             |
+| -------------------------------------- | -------------------------------------------------------- | ------------------------------------------- | ------------------ |
+| **Supabase**                           | Database hosting, authentication, file/photo storage     | All account and content data                | United States      |
+| **Resend**                             | Transactional email delivery                             | Email address and email delivery metadata   | United States      |
+| **Apple**                              | "Sign in with Apple" authentication                      | Apple-provided subject ID, optionally email | Per Apple's policy |
+| **Photon (Komoot)**                    | Address / place-name autocomplete when you submit a spot | The text you type into the search field     | European Union     |
+| **OSRM (Open Source Routing Machine)** | Routing / directions between spots                       | Origin and destination coordinates only     | Public service     |
 
 We may also disclose information if required by law (subpoena, court order, lawful government request), to enforce our Terms, to protect the safety of users or the public, or in connection with a sale or transfer of the Service (in which case the acquirer will be bound by this policy).
 
@@ -75,7 +73,7 @@ Some spot data in Streets is extracted from publicly available sources (for exam
 ## 5. Data Retention
 
 - **Active accounts**: we keep your account and content for as long as your account is active.
-- **Deleted accounts**: when you delete your account via the in-app Delete Account feature, your personal data (email, display name, avatar, auth identifiers) is removed promptly. Public submissions (spots, photos, reviews) are anonymized — they remain visible to preserve the integrity of other users' favorites, reviews, and comments, but are no longer associated with you.
+- **Deleted accounts**: when you delete your account via the in-app Delete Account feature, your personal data (email, display name, avatar, auth identifiers) is removed promptly. Favorites, likes, and reviews are deleted. Public spot submissions, photos, reports, and comments may remain visible to preserve the integrity of the shared spot database and discussion threads, but they are detached from your account or anonymized where practical.
 - **Backups**: encrypted backups containing residual personal data are purged within 30 days.
 - **Legal holds**: we may retain data longer if required by law or to resolve a dispute.
 
@@ -103,14 +101,14 @@ If you are in the European Economic Area or the United Kingdom, you have the fol
 
 The legal bases on which we rely are: (a) **performance of a contract** with you (to provide the Service); (b) **legitimate interests** in operating, securing, and improving the Service; and (c) **consent** for optional features like location access.
 
-### 6.2 California users (CCPA / CPRA)
+### 6.2 California users
 
-If you are a California resident, you have the right to:
+Depending on your relationship with Streets and applicable law, you may have privacy rights that include the right to:
 
 - Know what personal information we collect and how it is used and shared.
 - Delete personal information we have collected from you (subject to legal exceptions).
 - Correct inaccurate personal information.
-- Opt out of the "sale" or "sharing" of personal information — **we do not sell or share your personal information** as those terms are defined under the CCPA.
+- Opt out of the sale or sharing of personal information — **we do not sell your personal information or share it for cross-context behavioral advertising**.
 - Non-discrimination for exercising your rights.
 
 To exercise any of these rights, contact zachdodson34@gmail.com.
